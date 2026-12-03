@@ -51,8 +51,7 @@ function showPrices(pairs, name, when) {
   document.title = (p.get("n") || "Прайс") + " · Дорога Brio";
   const groups = [];
   for (const i of items) { const last = groups[groups.length - 1]; if (last && last.g === i.g) last.items.push(i); else groups.push({g: i.g, items: [i]}); }
-  app.innerHTML = `<header><h1>${esc(p.get("n") || "Прайс: детали деревянной железной дороги")}</h1>
-      <p class="sub">Совместимы с Brio${p.get("d") ? " · цены на " + esc(p.get("d")) : ""} · цена за штуку</p></header>
+  app.innerHTML = `<header><h1>${esc(p.get("n") || "Прайс: детали деревянной железной дороги")}</h1></header>
     ${groups.map(gr => `${gr.g ? `<h2>${esc(gr.g)}</h2>` : ""}<div class="grid">${gr.items.map(i =>
       card(i, `<span class="price">${rub(i.price)} <small>/ шт.</small></span>`)).join("")}</div>`).join("")}`;
   return true;
