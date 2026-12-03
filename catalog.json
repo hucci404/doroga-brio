@@ -2,27 +2,32 @@
  {
   "title": "Прямая 54",
   "img": "img/000.jpg",
-  "sha": "071271218d46f33aa4f5b8b9620a35e6b4e558b1168b46d3c81b769504ac2f81"
+  "sha": "071271218d46f33aa4f5b8b9620a35e6b4e558b1168b46d3c81b769504ac2f81",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 72",
   "img": "img/001.jpg",
-  "sha": "b267a1d556e078ff69f4fe8c6a73b2b55caf2a97f6703d5adbb7a1c66b5c5cf6"
+  "sha": "b267a1d556e078ff69f4fe8c6a73b2b55caf2a97f6703d5adbb7a1c66b5c5cf6",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 108",
   "img": "img/002.jpg",
-  "sha": "def96c30d81851e84a8ef5b4f87df02c10c3ef883524c7ad8c1ff0c0e9a026c5"
+  "sha": "def96c30d81851e84a8ef5b4f87df02c10c3ef883524c7ad8c1ff0c0e9a026c5",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 144",
   "img": "img/003.jpg",
-  "sha": "0e98fbdaab291f3edcdd70c47b58dbe2ba43850d640ea396f4a4a34b2c34a029"
+  "sha": "0e98fbdaab291f3edcdd70c47b58dbe2ba43850d640ea396f4a4a34b2c34a029",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 216",
   "img": "img/004.jpg",
-  "sha": "81ac9d455fc45105d333e7774d627144dee729c24f52c2dbfaac2150cdf57bc2"
+  "sha": "81ac9d455fc45105d333e7774d627144dee729c24f52c2dbfaac2150cdf57bc2",
+  "group": "Прямые"
  },
  {
   "title": "Изгиб большой влево",
@@ -47,47 +52,56 @@
  {
   "title": "Изгиб большой 22,5° влево",
   "img": "img/009.jpg",
-  "sha": "c25820c9f010a9de9461a336ce2c249a9898a2d804b7cc6ebdb6478fa7100479"
+  "sha": "c25820c9f010a9de9461a336ce2c249a9898a2d804b7cc6ebdb6478fa7100479",
+  "group": "Изгибы"
  },
  {
   "title": "Изгиб большой 22,5° вправо",
   "img": "img/010.jpg",
-  "sha": "8360c7bce731a412989dd54747b930bc215981c900dbee567316d15983ad59b4"
+  "sha": "8360c7bce731a412989dd54747b930bc215981c900dbee567316d15983ad59b4",
+  "group": "Изгибы"
  },
  {
   "title": "Изгиб малый 22,5° влево",
   "img": "img/011.jpg",
-  "sha": "06f2aeee9b4ba823d4d61b61be04745a4d8300b0ee1ecba1bdea8e944d757abd"
+  "sha": "06f2aeee9b4ba823d4d61b61be04745a4d8300b0ee1ecba1bdea8e944d757abd",
+  "group": "Изгибы"
  },
  {
   "title": "Изгиб малый 22,5° вправо",
   "img": "img/012.jpg",
-  "sha": "56dd69cf009c20316c585249243bcfdda439b9ea6f791e23e32042b7fec8bcfa"
+  "sha": "56dd69cf009c20316c585249243bcfdda439b9ea6f791e23e32042b7fec8bcfa",
+  "group": "Изгибы"
  },
  {
   "title": "Изгиб большой 90° влево",
   "img": "img/013.jpg",
-  "sha": "9fe5909ec9f0bf3e1583be4b1263e8bae3c90470bd2f4803ee857ddd6027d1dc"
+  "sha": "9fe5909ec9f0bf3e1583be4b1263e8bae3c90470bd2f4803ee857ddd6027d1dc",
+  "group": "Изгибы"
  },
  {
   "title": "Изгиб большой 90° вправо",
   "img": "img/014.jpg",
-  "sha": "968f9953edfd1e17d943f74d36a1215938935dbf5ecf635937e575c6ac54115f"
+  "sha": "968f9953edfd1e17d943f74d36a1215938935dbf5ecf635937e575c6ac54115f",
+  "group": "Изгибы"
  },
  {
   "title": "Изгиб малый 90° влево",
   "img": "img/015.jpg",
-  "sha": "5c53b1936e42239e0d19fc0125efe37af8bac81013feeea32127122f538c3d4d"
+  "sha": "5c53b1936e42239e0d19fc0125efe37af8bac81013feeea32127122f538c3d4d",
+  "group": "Изгибы"
  },
  {
   "title": "Изгиб малый 90° вправо",
   "img": "img/016.jpg",
-  "sha": "0e9dad2eedcc6114e152673229f8fe7353907647131e400cf660b842e8380d12"
+  "sha": "0e9dad2eedcc6114e152673229f8fe7353907647131e400cf660b842e8380d12",
+  "group": "Изгибы"
  },
  {
   "title": "Гибкая прямая 144",
   "img": "img/017.jpg",
-  "sha": "aa1a61900dc49421592defae19e873fcac4732be6f9d01a4a06984f086755ede"
+  "sha": "aa1a61900dc49421592defae19e873fcac4732be6f9d01a4a06984f086755ede",
+  "group": "Прямые"
  },
  {
   "title": "Стрелка 45° влево",
@@ -112,12 +126,14 @@
  {
   "title": "Стрелка 22,5° влево",
   "img": "img/022.jpg",
-  "sha": "97f925d0e481fab12c862b634d0cc01553d0d330264d196b5f5bf1bb76fabb73"
+  "sha": "97f925d0e481fab12c862b634d0cc01553d0d330264d196b5f5bf1bb76fabb73",
+  "group": "Стрелки"
  },
  {
   "title": "Стрелка 22,5° вправо",
   "img": "img/023.jpg",
-  "sha": "56d733ac57024861f94a63a221e24e875a47b7192449f4873975d5a26cd4f753"
+  "sha": "56d733ac57024861f94a63a221e24e875a47b7192449f4873975d5a26cd4f753",
+  "group": "Стрелки"
  },
  {
   "title": "Стрелка Y 45°",
@@ -127,7 +143,8 @@
  {
   "title": "Стрелка Y 22,5°",
   "img": "img/025.jpg",
-  "sha": "04261d2a5f7aead0e06b64c498c81900b49e95aa476257a86a41b9ad30c5dc3f"
+  "sha": "04261d2a5f7aead0e06b64c498c81900b49e95aa476257a86a41b9ad30c5dc3f",
+  "group": "Стрелки"
  },
  {
   "title": "Стрелка малая влево",
@@ -147,52 +164,62 @@
  {
   "title": "Стрелка трёхсторонняя",
   "img": "img/029.jpg",
-  "sha": "73346503b9ae00c305b5856d1462b51e629901f29afd9a901eac8cb3ca9cf6ef"
+  "sha": "73346503b9ae00c305b5856d1462b51e629901f29afd9a901eac8cb3ca9cf6ef",
+  "group": "Стрелки"
  },
  {
   "title": "Стрелка Т-образная",
   "img": "img/030.jpg",
-  "sha": "401c6e66907b6558f9292101712e67dcdbbd5b7ea54f214537f62f9ae91f35fe"
+  "sha": "401c6e66907b6558f9292101712e67dcdbbd5b7ea54f214537f62f9ae91f35fe",
+  "group": "Стрелки"
  },
  {
   "title": "Стрелка на соседний путь влево",
   "img": "img/031.jpg",
-  "sha": "650a6bccf376ee7909728014856083ee3dac0b0d58609cb1a7e1b99f37fae09c"
+  "sha": "650a6bccf376ee7909728014856083ee3dac0b0d58609cb1a7e1b99f37fae09c",
+  "group": "Стрелки"
  },
  {
   "title": "Стрелка на соседний путь вправо",
   "img": "img/032.jpg",
-  "sha": "de4bfcf131aae5f542d58a52da51dba40eadc8209b6e9b90af6272a86f0d7a59"
+  "sha": "de4bfcf131aae5f542d58a52da51dba40eadc8209b6e9b90af6272a86f0d7a59",
+  "group": "Стрелки"
  },
  {
   "title": "Стрелка в два параллельных пути",
   "img": "img/033.jpg",
-  "sha": "ab5ce22aa25253a0e1cc9a7b0dedbacc0382fa7d8b2879a0e43a675ae20b6d04"
+  "sha": "ab5ce22aa25253a0e1cc9a7b0dedbacc0382fa7d8b2879a0e43a675ae20b6d04",
+  "group": "Стрелки"
  },
  {
   "title": "Перекрёсток 90°",
   "img": "img/034.jpg",
-  "sha": "6b3a4d7b7188487688517fbf0ef409dab642dedb1fd4bcf2fdd9f70415e563ba"
+  "sha": "6b3a4d7b7188487688517fbf0ef409dab642dedb1fd4bcf2fdd9f70415e563ba",
+  "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Перекрёсток 45°",
   "img": "img/035.jpg",
-  "sha": "6c6a46853e0c64cb5d87564550379e060ae378d79ec04b0d402ac5a41713017b"
+  "sha": "6c6a46853e0c64cb5d87564550379e060ae378d79ec04b0d402ac5a41713017b",
+  "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Перекрёсток изогнутый",
   "img": "img/036.jpg",
-  "sha": "f29632cfc6d2788ee0ccb81f3b5f7ab0f48aae72391b7f295afd0ccc2ee40759"
+  "sha": "f29632cfc6d2788ee0ccb81f3b5f7ab0f48aae72391b7f295afd0ccc2ee40759",
+  "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Двойная прямая 216",
   "img": "img/037.jpg",
-  "sha": "a117c845638472a9489d4272d38699721939f461800b44a7e5270c6679927ffe"
+  "sha": "a117c845638472a9489d4272d38699721939f461800b44a7e5270c6679927ffe",
+  "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Двойная прямая с переездом",
   "img": "img/038.jpg",
-  "sha": "e8c33a5edfd09c023f5540fd60e23b75dbb40c703782c767ed1cfd114f752857"
+  "sha": "e8c33a5edfd09c023f5540fd60e23b75dbb40c703782c767ed1cfd114f752857",
+  "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Двойной изгиб большой влево",
@@ -217,231 +244,277 @@
  {
   "title": "Переходник папа-папа",
   "img": "img/043.jpg",
-  "sha": "63f8f017130b316595a48470f2e0992d92f5daf30ecf2857712192bdf12e73f7"
+  "sha": "63f8f017130b316595a48470f2e0992d92f5daf30ecf2857712192bdf12e73f7",
+  "group": "Прочее"
  },
  {
   "title": "Переходник мама-мама",
   "img": "img/044.jpg",
-  "sha": "907823f7d2bab6f5b883dd8549259e6e521cd6f696154e7f469f89d7ea8b1b8a"
+  "sha": "907823f7d2bab6f5b883dd8549259e6e521cd6f696154e7f469f89d7ea8b1b8a",
+  "group": "Прочее"
  },
  {
   "title": "Тупик",
   "img": "img/045.jpg",
-  "sha": "5c64f6ca88d417e0ce1f0852a4d2f7760d1af6c7b3265552151c402390bb29fa"
+  "sha": "5c64f6ca88d417e0ce1f0852a4d2f7760d1af6c7b3265552151c402390bb29fa",
+  "group": "Прочее"
  },
  {
   "title": "Тупик с упором",
   "img": "img/046.jpg",
-  "sha": "65f711d65cc399da8df487c7a53080b692c667db211a6ef92b1980f35ad74bb2"
+  "sha": "65f711d65cc399da8df487c7a53080b692c667db211a6ef92b1980f35ad74bb2",
+  "group": "Прочее"
  },
  {
   "title": "Пандус погрузочный",
   "img": "img/047.jpg",
-  "sha": "c55e33df9792f36c16855461122efd56a0af56f0cea9b3831503b0ad4963ec34"
+  "sha": "c55e33df9792f36c16855461122efd56a0af56f0cea9b3831503b0ad4963ec34",
+  "group": "Прочее"
  },
  {
   "title": "Переезд для машинок",
   "img": "img/048.jpg",
-  "sha": "c77933dfde14484f3201647749139b9193bcaf4104c634448167ec45ee09ffdf"
+  "sha": "c77933dfde14484f3201647749139b9193bcaf4104c634448167ec45ee09ffdf",
+  "group": "Прочее"
  },
  {
   "title": "Платформа станции слева",
   "img": "img/049.jpg",
-  "sha": "2dfc348beb1f3b870a6b78e42da10a1b8c308a3d3c4d9dde8f8cb2aafc1d6a40"
+  "sha": "2dfc348beb1f3b870a6b78e42da10a1b8c308a3d3c4d9dde8f8cb2aafc1d6a40",
+  "group": "Прочее"
  },
  {
   "title": "Платформа станции справа",
   "img": "img/050.jpg",
-  "sha": "d38837b79a58e7f9645c6d6f8c83043cc2afb9aa85becd582fc5bdad9c8d3eaa"
+  "sha": "d38837b79a58e7f9645c6d6f8c83043cc2afb9aa85becd582fc5bdad9c8d3eaa",
+  "group": "Прочее"
  },
  {
   "title": "Подъём 64 мм",
   "img": "img/051.jpg",
-  "sha": "3e683b7544b8e1edd2d4a46db594dbb3a35c5c6848a5e5b592008de3819d17f0"
+  "sha": "3e683b7544b8e1edd2d4a46db594dbb3a35c5c6848a5e5b592008de3819d17f0",
+  "group": "Подъёмы, мосты, опоры"
  },
  {
   "title": "Подъём N 64 мм (на опору)",
   "img": "img/052.jpg",
-  "sha": "1935e011415ee8448badf061c9833dedda41cb726aa26be7e984f02c437c41fa"
+  "sha": "1935e011415ee8448badf061c9833dedda41cb726aa26be7e984f02c437c41fa",
+  "group": "Подъёмы, мосты, опоры"
  },
  {
   "title": "Мост 64 мм",
   "img": "img/053.jpg",
-  "sha": "6cd68c42bdbc79fe899b77886ba6bf0a9a3fb3e44874347fe5a3f2e8c5272698"
+  "sha": "6cd68c42bdbc79fe899b77886ba6bf0a9a3fb3e44874347fe5a3f2e8c5272698",
+  "group": "Подъёмы, мосты, опоры"
  },
  {
   "title": "Опора 64 мм",
   "img": "img/054.jpg",
-  "sha": "144fc878621d1cbc190a858a2899789fc17d26833a196279823a977311c8abe0"
+  "sha": "144fc878621d1cbc190a858a2899789fc17d26833a196279823a977311c8abe0",
+  "group": "Подъёмы, мосты, опоры"
  },
  {
   "title": "Опора-стык 64 мм",
   "img": "img/055.jpg",
-  "sha": "d8ed2e1d3ddd07f5cb75dfda26eed99319834677f43d820e4ab259e9e2ee2c6b"
+  "sha": "d8ed2e1d3ddd07f5cb75dfda26eed99319834677f43d820e4ab259e9e2ee2c6b",
+  "group": "Подъёмы, мосты, опоры"
  },
  {
   "title": "Тоннель 108",
   "img": "img/056.jpg",
-  "sha": "93a50902499a68af6fefc756d0562598b66306b201a70427a34e9a2a92f8ea8c"
+  "sha": "93a50902499a68af6fefc756d0562598b66306b201a70427a34e9a2a92f8ea8c",
+  "group": "Тоннели"
  },
  {
   "title": "Тоннель 200 szili83 на прямой 216",
   "img": "img/057.jpg",
-  "sha": "a8993ef0345e02d1d62ccb69339243510c8dea5a9a0cf572d89f46e190362363"
+  "sha": "a8993ef0345e02d1d62ccb69339243510c8dea5a9a0cf572d89f46e190362363",
+  "group": "Тоннели"
  },
  {
   "title": "Прямая 31,8 на лего 32 мм",
   "img": "img/058.jpg",
-  "sha": "c8c9032ba9ec8a720a7940b485c9e72d3ce3952b27661b120fd4c4c74128a9d4"
+  "sha": "c8c9032ba9ec8a720a7940b485c9e72d3ce3952b27661b120fd4c4c74128a9d4",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 47,8 на лего 32 мм",
   "img": "img/059.jpg",
-  "sha": "1fddf115669e52ca5127d18dc54b6b2355e2ae739d0e6dd1d0f418bed75cfa85"
+  "sha": "1fddf115669e52ca5127d18dc54b6b2355e2ae739d0e6dd1d0f418bed75cfa85",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 63,8 на лего 32 мм",
   "img": "img/060.jpg",
-  "sha": "df53cff10261308b486f53d91a332a8d906841d434198a17dc3234e1efe8ba32"
+  "sha": "df53cff10261308b486f53d91a332a8d906841d434198a17dc3234e1efe8ba32",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 79,8 на лего 32 мм",
   "img": "img/061.jpg",
-  "sha": "c272984b3a3b4d90ea0866216db4afaaea54f0be748c3ef33318f3dd452f8686"
+  "sha": "c272984b3a3b4d90ea0866216db4afaaea54f0be748c3ef33318f3dd452f8686",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 95,8 на лего 32 мм",
   "img": "img/062.jpg",
-  "sha": "84095f6ab29c61772478e564fbf8661056e1407463ec9a5737423b8c00363806"
+  "sha": "84095f6ab29c61772478e564fbf8661056e1407463ec9a5737423b8c00363806",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 159,8 на лего 32 мм",
   "img": "img/063.jpg",
-  "sha": "7e2f77b4e3642853a1cbe84b511f1a88da61d248e502e8643f22dbc70c40cd24"
+  "sha": "7e2f77b4e3642853a1cbe84b511f1a88da61d248e502e8643f22dbc70c40cd24",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 47,8 на лего 48 мм",
   "img": "img/064.jpg",
-  "sha": "9d19c65bc75098751f427ae82c1e62ec979de103e8ec58dab4458676244d7041"
+  "sha": "9d19c65bc75098751f427ae82c1e62ec979de103e8ec58dab4458676244d7041",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 63,8 на лего 48 мм",
   "img": "img/065.jpg",
-  "sha": "de96faa3e34fa84014bcf50a1ea1edee39c6207910575f828e350fa6e4157b2a"
+  "sha": "de96faa3e34fa84014bcf50a1ea1edee39c6207910575f828e350fa6e4157b2a",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 79,8 на лего 48 мм",
   "img": "img/066.jpg",
-  "sha": "d000d8af5c9d737d197e5389b39039993177124ea5060842dae3af738e60ea22"
+  "sha": "d000d8af5c9d737d197e5389b39039993177124ea5060842dae3af738e60ea22",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 95,8 на лего 48 мм",
   "img": "img/067.jpg",
-  "sha": "27ad80d967e9c2ec33f4bfc8eae14feaca22f26ef361608920f705029dcc583d"
+  "sha": "27ad80d967e9c2ec33f4bfc8eae14feaca22f26ef361608920f705029dcc583d",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 111,8 на лего 48 мм",
   "img": "img/068.jpg",
-  "sha": "2bbefb3b5051bb8e2594dd471d5a193053ef0000935c0f4e37a8d927641ae1bd"
+  "sha": "2bbefb3b5051bb8e2594dd471d5a193053ef0000935c0f4e37a8d927641ae1bd",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 127,8 на лего 48 мм",
   "img": "img/069.jpg",
-  "sha": "34963573bcaaa42317cbed9bce81057183fa9f732fdd61afb2ad9d77e38a27b6"
+  "sha": "34963573bcaaa42317cbed9bce81057183fa9f732fdd61afb2ad9d77e38a27b6",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 143,8 на лего 48 мм",
   "img": "img/070.jpg",
-  "sha": "db229c626ac89134f48604ab2e6437dc6dcb7ad5da0b63c97115c498d8f27d57"
+  "sha": "db229c626ac89134f48604ab2e6437dc6dcb7ad5da0b63c97115c498d8f27d57",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 159,8 на лего 48 мм",
   "img": "img/071.jpg",
-  "sha": "ef9a3f28bb3930313bae97f0aa134facf6bf6906f331ff933b8f935ef4092c76"
+  "sha": "ef9a3f28bb3930313bae97f0aa134facf6bf6906f331ff933b8f935ef4092c76",
+  "group": "Прямые"
  },
  {
   "title": "Прямая 159,8 на лего 64 мм",
   "img": "img/072.jpg",
-  "sha": "470593c9cdf21bb01173a5c7bfea73fe6d5560a7702b633b197bfb55df8ff92c"
+  "sha": "470593c9cdf21bb01173a5c7bfea73fe6d5560a7702b633b197bfb55df8ff92c",
+  "group": "Прямые"
  },
  {
   "title": "Изгиб большой 45° влево",
   "img": "img/073.jpg",
-  "sha": "e0956ee1fbabd0da6e2f802e5af0382f00e3a740a86f4327a24b2326c92038e7"
+  "sha": "e0956ee1fbabd0da6e2f802e5af0382f00e3a740a86f4327a24b2326c92038e7",
+  "group": "Изгибы"
  },
  {
   "title": "Изгиб большой 45° вправо",
   "img": "img/074.jpg",
-  "sha": "8cc6ab9c78e35f313cbac4440b1341f91d6d1fb5b65cca916d407162390e1446"
+  "sha": "8cc6ab9c78e35f313cbac4440b1341f91d6d1fb5b65cca916d407162390e1446",
+  "group": "Изгибы"
  },
  {
   "title": "Изгиб малый 45° влево",
   "img": "img/075.jpg",
-  "sha": "eb5136c469c3e32ee754bdc38d9b3f012c3ab9b2886662a3f26ab45ac9ed5158"
+  "sha": "eb5136c469c3e32ee754bdc38d9b3f012c3ab9b2886662a3f26ab45ac9ed5158",
+  "group": "Изгибы"
  },
  {
   "title": "Изгиб малый 45° вправо",
   "img": "img/076.jpg",
-  "sha": "9c99dd2d78df0717b5571997700fcd377977296f38bdaa4a64b99e7ff79345cb"
+  "sha": "9c99dd2d78df0717b5571997700fcd377977296f38bdaa4a64b99e7ff79345cb",
+  "group": "Изгибы"
  },
  {
   "title": "Стрелка малая 45° влево",
   "img": "img/077.jpg",
-  "sha": "79ed81db712f989d0afa51e25966c5fa64945231dbff3a013e414398acc86ec4"
+  "sha": "79ed81db712f989d0afa51e25966c5fa64945231dbff3a013e414398acc86ec4",
+  "group": "Стрелки"
  },
  {
   "title": "Стрелка малая 45° вправо",
   "img": "img/078.jpg",
-  "sha": "6b2623b68ff01428395de6410ae03bb2f5f89cf177cdd9fc2e1bbb7bb34b99e9"
+  "sha": "6b2623b68ff01428395de6410ae03bb2f5f89cf177cdd9fc2e1bbb7bb34b99e9",
+  "group": "Стрелки"
  },
  {
   "title": "Стрелка Y малая 45°",
   "img": "img/079.jpg",
-  "sha": "f3496a39123533fc5f34eab822761c1d34e2fbba6ce0ac92383c040e477fdf8d"
+  "sha": "f3496a39123533fc5f34eab822761c1d34e2fbba6ce0ac92383c040e477fdf8d",
+  "group": "Стрелки"
  },
  {
   "title": "Двойной изгиб большой 45° влево",
   "img": "img/080.jpg",
-  "sha": "4247a364d00324b7f5a183a29d0d6a6f1b48956ff6501ad01d720c5f8201d192"
+  "sha": "4247a364d00324b7f5a183a29d0d6a6f1b48956ff6501ad01d720c5f8201d192",
+  "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Двойной изгиб большой 45° вправо",
   "img": "img/081.jpg",
-  "sha": "f51d2ae1eea54f34008752ec8b8751e62fe7b19b877cd88963fa9784b8ae3a54"
+  "sha": "f51d2ae1eea54f34008752ec8b8751e62fe7b19b877cd88963fa9784b8ae3a54",
+  "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Двойной изгиб малый 45° влево",
   "img": "img/082.jpg",
-  "sha": "a3d66eb1c220f5a45e1ce85fb1d69b301ec0b7a13eb0dba5a7c71d72cba1a9c2"
+  "sha": "a3d66eb1c220f5a45e1ce85fb1d69b301ec0b7a13eb0dba5a7c71d72cba1a9c2",
+  "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Двойной изгиб малый 45° вправо",
   "img": "img/083.jpg",
-  "sha": "407d0db618b658443fdf1fb85e23e721190ffc47bf25a962fb7c67996dca70fb"
+  "sha": "407d0db618b658443fdf1fb85e23e721190ffc47bf25a962fb7c67996dca70fb",
+  "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Стрелка большая 45° влево",
   "img": "img/084.jpg",
-  "sha": "33a54e150231deaec2d3f8a9edc77c2c3e6ec0f673c04c6ed5f1ce68b6c07f83"
+  "sha": "33a54e150231deaec2d3f8a9edc77c2c3e6ec0f673c04c6ed5f1ce68b6c07f83",
+  "group": "Стрелки"
  },
  {
   "title": "Стрелка большая 45° вправо",
   "img": "img/085.jpg",
-  "sha": "73c096f6a3b2801c0fc2d91ff28738fd2f42c8b447aa2eb9293a34f4629c48d9"
+  "sha": "73c096f6a3b2801c0fc2d91ff28738fd2f42c8b447aa2eb9293a34f4629c48d9",
+  "group": "Стрелки"
  },
  {
   "title": "Стрелка большая 45° с ручкой влево",
   "img": "img/086.jpg",
-  "sha": "aa854a08cb61ae67fa4dcccc91416602730b9ad94901150f5a9dd08b8def3c17"
+  "sha": "aa854a08cb61ae67fa4dcccc91416602730b9ad94901150f5a9dd08b8def3c17",
+  "group": "Стрелки"
  },
  {
   "title": "Стрелка большая 45° с ручкой вправо",
   "img": "img/087.jpg",
-  "sha": "1720df3cbf8a7524c43e820c2083a354296c6406b47a012799180280ce36fcfe"
+  "sha": "1720df3cbf8a7524c43e820c2083a354296c6406b47a012799180280ce36fcfe",
+  "group": "Стрелки"
  },
  {
   "title": "Стрелка Y большая 45°",
   "img": "img/088.jpg",
-  "sha": "c77c7038022d4d4fefb6cb34fb859ade80af052466d683227fe58b3211cb0534"
+  "sha": "c77c7038022d4d4fefb6cb34fb859ade80af052466d683227fe58b3211cb0534",
+  "group": "Стрелки"
  }
 ]
