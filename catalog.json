@@ -363,5 +363,60 @@
   "title": "Прямая 159,8 на лего 64 мм",
   "img": "img/072.jpg",
   "sha": "470593c9cdf21bb01173a5c7bfea73fe6d5560a7702b633b197bfb55df8ff92c"
+ },
+ {
+  "title": "Изгиб большой 45° влево",
+  "img": "img/073.jpg",
+  "sha": "e0956ee1fbabd0da6e2f802e5af0382f00e3a740a86f4327a24b2326c92038e7"
+ },
+ {
+  "title": "Изгиб большой 45° вправо",
+  "img": "img/074.jpg",
+  "sha": "8cc6ab9c78e35f313cbac4440b1341f91d6d1fb5b65cca916d407162390e1446"
+ },
+ {
+  "title": "Изгиб малый 45° влево",
+  "img": "img/075.jpg",
+  "sha": "eb5136c469c3e32ee754bdc38d9b3f012c3ab9b2886662a3f26ab45ac9ed5158"
+ },
+ {
+  "title": "Изгиб малый 45° вправо",
+  "img": "img/076.jpg",
+  "sha": "9c99dd2d78df0717b5571997700fcd377977296f38bdaa4a64b99e7ff79345cb"
+ },
+ {
+  "title": "Стрелка малая 45° влево",
+  "img": "img/077.jpg",
+  "sha": "79ed81db712f989d0afa51e25966c5fa64945231dbff3a013e414398acc86ec4"
+ },
+ {
+  "title": "Стрелка малая 45° вправо",
+  "img": "img/078.jpg",
+  "sha": "6b2623b68ff01428395de6410ae03bb2f5f89cf177cdd9fc2e1bbb7bb34b99e9"
+ },
+ {
+  "title": "Стрелка Y малая 45°",
+  "img": "img/079.jpg",
+  "sha": "f3496a39123533fc5f34eab822761c1d34e2fbba6ce0ac92383c040e477fdf8d"
+ },
+ {
+  "title": "Двойной изгиб большой 45° влево",
+  "img": "img/080.jpg",
+  "sha": "4247a364d00324b7f5a183a29d0d6a6f1b48956ff6501ad01d720c5f8201d192"
+ },
+ {
+  "title": "Двойной изгиб большой 45° вправо",
+  "img": "img/081.jpg",
+  "sha": "f51d2ae1eea54f34008752ec8b8751e62fe7b19b877cd88963fa9784b8ae3a54"
+ },
+ {
+  "title": "Двойной изгиб малый 45° влево",
+  "img": "img/082.jpg",
+  "sha": "a3d66eb1c220f5a45e1ce85fb1d69b301ec0b7a13eb0dba5a7c71d72cba1a9c2"
+ },
+ {
+  "title": "Двойной изгиб малый 45° вправо",
+  "img": "img/083.jpg",
+  "sha": "407d0db618b658443fdf1fb85e23e721190ffc47bf25a962fb7c67996dca70fb"
  }
 ]
