@@ -418,5 +418,30 @@
   "title": "Двойной изгиб малый 45° вправо",
   "img": "img/083.jpg",
   "sha": "407d0db618b658443fdf1fb85e23e721190ffc47bf25a962fb7c67996dca70fb"
+ },
+ {
+  "title": "Стрелка большая 45° влево",
+  "img": "img/084.jpg",
+  "sha": "33a54e150231deaec2d3f8a9edc77c2c3e6ec0f673c04c6ed5f1ce68b6c07f83"
+ },
+ {
+  "title": "Стрелка большая 45° вправо",
+  "img": "img/085.jpg",
+  "sha": "73c096f6a3b2801c0fc2d91ff28738fd2f42c8b447aa2eb9293a34f4629c48d9"
+ },
+ {
+  "title": "Стрелка большая 45° с ручкой влево",
+  "img": "img/086.jpg",
+  "sha": "aa854a08cb61ae67fa4dcccc91416602730b9ad94901150f5a9dd08b8def3c17"
+ },
+ {
+  "title": "Стрелка большая 45° с ручкой вправо",
+  "img": "img/087.jpg",
+  "sha": "1720df3cbf8a7524c43e820c2083a354296c6406b47a012799180280ce36fcfe"
+ },
+ {
+  "title": "Стрелка Y большая 45°",
+  "img": "img/088.jpg",
+  "sha": "c77c7038022d4d4fefb6cb34fb859ade80af052466d683227fe58b3211cb0534"
  }
 ]
