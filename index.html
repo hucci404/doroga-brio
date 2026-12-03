@@ -40,9 +40,14 @@ const rub = v => v.toLocaleString("ru-RU", Number.isInteger(v) ? {maximumFractio
 const card = (i, under) => `<div class="item"><div class="im">${i.img ? `<img src="${esc(i.img)}" alt="" loading="lazy">` : ""}</div>
   <div class="c"><span class="t">${esc(i.t)}</span>${under}</div></div>`;
 function priceList(p) {   // прайс: #p=<номер>~<цена>,...&n=заголовок&d=дата
-  const items = (p.get("p") || "").split(",").map(s => s.match(/^(\d+)~(\d+(?:\.\d+)?)$/)).filter(m => m && CATALOG[+m[1]])
-    .map(m => ({t: CATALOG[+m[1]][0], img: CATALOG[+m[1]][1], g: CATALOG[+m[1]][2] || "", price: +m[2]}));
+  const pairs = (p.get("p") || "").split(",").map(s => s.match(/^(\d+)~(\d+(?:\.\d+)?)$/)).filter(Boolean).map(m => [+m[1], +m[2]]);
+  return showPrices(pairs, p.get("n"), p.get("d"));
+}
+function showPrices(pairs, name, when) {
+  const items = pairs.filter(([n]) => CATALOG[n])
+    .map(([n, price]) => ({t: CATALOG[n][0], img: CATALOG[n][1], g: CATALOG[n][2] || "", price}));
   if (!items.length) return false;
+  const p = new Map([["n", name], ["d", when]]);
   document.title = (p.get("n") || "Прайс") + " · Дорога Brio";
   const groups = [];
   for (const i of items) { const last = groups[groups.length - 1]; if (last && last.g === i.g) last.items.push(i); else groups.push({g: i.g, items: [i]}); }
@@ -52,8 +57,16 @@ function priceList(p) {   // прайс: #p=<номер>~<цена>,...&n=заг
       card(i, `<span class="price">${rub(i.price)} <small>/ шт.</small></span>`)).join("")}</div>`).join("")}`;
   return true;
 }
+async function current() {   // короткая ссылка без #: прайс, который программа выложила последним (price.json)
+  try {
+    const got = await (await fetch("price.json?" + Date.now(), {cache: "no-store"})).json();
+    if (showPrices(got.items || [], got.title, got.date)) return;
+  } catch (e) {}
+  app.innerHTML = `<h1>Дорога Brio</h1><p class="sub">Прайс скоро появится. Обновите страницу через минуту.</p>`;
+}
 function draw() {
   const p = new URLSearchParams(location.hash.slice(1));
+  if (!location.hash || location.hash === "#") return current();
   if (p.has("p") && priceList(p)) return;
   const items = (p.get("i") || "").split(",").map(s => s.match(/^(\d+)x(\d+)$/)).filter(m => m && CATALOG[+m[1]] && +m[2] > 0)
     .map(m => ({t: CATALOG[+m[1]][0], img: CATALOG[+m[1]][1], q: +m[2]}));
