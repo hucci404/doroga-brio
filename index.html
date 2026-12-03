@@ -4,31 +4,37 @@
 <title>Дорога Brio</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Unbounded:wght@600&display=swap">
 <style>
-/* Страница покупателя на своём хостинге: набор приходит в самой ссылке (#i=номер x штук,...&t=итог&o=старая&n=название&d=дата).
-   Картинки и названия деталей — внутри страницы; цен деталей, себестоимости и наценки здесь нет. */
-:root{--bg:#f2f3f0;--surface:#fff;--ink:#1d2320;--muted:#66706a;--line:#dde1db;--accent:#a35f24;
-  --f-display:"Unbounded","Segoe UI",system-ui,sans-serif;--f-body:"Manrope","Segoe UI",system-ui,-apple-system,sans-serif}
-@media (prefers-color-scheme:dark){:root{--bg:#141816;--surface:#1d2220;--ink:#e8ece9;--muted:#9aa49e;--line:#2c3330;--accent:#e2a265;color-scheme:dark}}
+/* Страница покупателя (GitHub Pages). Прайс: без # — price.json от программы, #p=номер~цена,...; прежние наборы —
+   #i=номер x штук,...&t=итог. Цен себестоимости здесь нет.
+   Оформление «Фанера и зелень» (выбор пользователя 03.12.2026): тёплый фанерный фон, тёмно-зелёный акцент,
+   цена — зелёная бирка-ценник. Одна светлая тема: цвета заданы явно. */
+:root{--bg:#f3ece0;--surface:#fffdf8;--ink:#2b2a26;--muted:#7a7264;--line:#e2d6c1;--rule:#cdbfa6;--accent:#2f5d46;
+  --accent-ink:#ffffff;--f-display:"Unbounded","Segoe UI",system-ui,sans-serif;
+  --f-body:"Manrope","Segoe UI",system-ui,-apple-system,sans-serif;color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 var(--f-body);font-variant-numeric:tabular-nums}
-.wrap{max-width:980px;margin:0 auto;padding:max(22px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 40px max(16px,env(safe-area-inset-left,0px));
-  display:flex;flex-direction:column;gap:16px}
-h1{font:600 clamp(22px,5vw,30px)/1.15 var(--f-display);margin:0;text-wrap:balance}
+.wrap{max-width:1000px;margin:0 auto;padding:max(22px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 40px max(16px,env(safe-area-inset-left,0px));
+  display:flex;flex-direction:column;gap:14px}
+header{border-bottom:2px solid var(--accent);padding-bottom:12px}
+h1{font:600 clamp(21px,5vw,30px)/1.2 var(--f-display);margin:0;color:var(--accent);text-wrap:balance}
+h2{font:600 16px/1.2 var(--f-display);margin:12px 0 0;color:var(--accent);display:flex;align-items:center;gap:10px}
+h2::after{content:"";flex:1;height:1px;background:var(--rule)}
 .sub{color:var(--muted);font-size:13.5px;margin:0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
-@media (max-width:460px){.grid{grid-template-columns:1fr 1fr;gap:8px}}
-.item{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+@media (max-width:460px){.grid{grid-template-columns:1fr 1fr;gap:10px}}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
 .im{aspect-ratio:1;background:#fff;max-width:100%}
 .im img{width:100%;height:100%;object-fit:contain;display:block}
-.c{padding:8px 10px 10px;display:flex;flex-direction:column;gap:2px}
+.c{padding:8px 10px 10px;display:flex;flex-direction:column;gap:5px}
 .t{font-weight:700;font-size:14px;line-height:1.25}
 .q{color:var(--accent);font-weight:700}
-.total{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.price{align-self:flex-start;position:relative;background:var(--accent);color:var(--accent-ink);
+  font:600 16px/1.2 var(--f-display);padding:4px 11px 4px 16px;border-radius:4px 14px 14px 4px;white-space:nowrap}
+.price::before{content:"";position:absolute;left:6px;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:var(--bg)}
+.price small{font:500 12px var(--f-body);opacity:.8}
+.total{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .final{font:600 clamp(26px,6vw,34px)/1.1 var(--f-display);color:var(--accent)}
 .old{color:var(--muted);text-decoration:line-through}
-h2{font:600 16px/1.2 var(--f-display);margin:10px 0 0}
-.price{font:600 17px/1.2 var(--f-display);color:var(--accent)}
-.price small{font:500 12px var(--f-body);color:var(--muted)}
 </style></head><body>
 <div class="wrap" id="app"></div>
 <script>
