@@ -2,31 +2,31 @@
  {
   "title": "Прямая 54",
   "img": "img/000.jpg",
-  "sha": "d73c37dba59049de35e6190457e47778908c0c36f59d0ade12d66ff515aa5866",
+  "sha": "e6753a6d6cf00013cc6812368ab8d73d46798ceb281164723fbcefe3e93ed02f",
   "group": "Прямые"
  },
  {
   "title": "Прямая 72",
   "img": "img/001.jpg",
-  "sha": "e5e88ef9f6a091769e7ef3ba285d4cfd361579f3c7e14c0ad7fcc75d91957496",
+  "sha": "4eed22589b3d0966dba5f9de7c87fcafe7acef51d5b2faabf031f88c262106b4",
   "group": "Прямые"
  },
  {
   "title": "Прямая 108",
   "img": "img/002.jpg",
-  "sha": "1de5700555e1cc251c8a64c6b7965ae5676886d1635eda8b0025e432a811a8b3",
+  "sha": "ba2cb1778a081280ef7ce3ecd1b3fe2282536270afe18fd342d41b749423eafb",
   "group": "Прямые"
  },
  {
   "title": "Прямая 144",
   "img": "img/003.jpg",
-  "sha": "732ae3e75d6e00a46b863239442daa076e4b5fe6dd8fdaa33ea224fe5322a912",
+  "sha": "493ae8da96354a27bc84871e41ec6dcf735c14143c6cff87d794deb76731bb44",
   "group": "Прямые"
  },
  {
   "title": "Прямая 216",
   "img": "img/004.jpg",
-  "sha": "17762f10e90bc197c29012bfb0a0f23155f1386f1b29cbcad7ec46948390cedb",
+  "sha": "7ea4a86b2d2b7cec478fc90f4c65e51ad924f2c65f74f3f3859e2b9a71206072",
   "group": "Прямые"
  },
  {
@@ -52,55 +52,55 @@
  {
   "title": "Изгиб большой 22,5° влево",
   "img": "img/009.jpg",
-  "sha": "50f4d2cd4d325f020dca39857a26746048205123a50f8070bb3b0378dc9417c9",
+  "sha": "3a71fdccb636b8e6b068cc7d86f20855206c0f3ffc9b56f85b8fb964420cbfc3",
   "group": "Изгибы"
  },
  {
   "title": "Изгиб большой 22,5° вправо",
   "img": "img/010.jpg",
-  "sha": "458a37035820b4b637564bd8727c31f915c07d4541b03841fde152e26eff1ef4",
+  "sha": "02d48fa1540967509f821fc6e25126d942bd7e933f7f1425f77114c322e44805",
   "group": "Изгибы"
  },
  {
   "title": "Изгиб малый 22,5° влево",
   "img": "img/011.jpg",
-  "sha": "da81be6450c7551d903ac39c40ff9184cd7bfcddf9a4b83b1e9ffd499f01f7ee",
+  "sha": "28eaa11479456e2893e0096c617c7aa3effd0abe288a8364f578f7ce2d28d17a",
   "group": "Изгибы"
  },
  {
   "title": "Изгиб малый 22,5° вправо",
   "img": "img/012.jpg",
-  "sha": "601b6f46b17c15918db208c7a3c201af598f6cad9ddab5c99b44de251b072835",
+  "sha": "7203879d0eba8d71c1a6ce1e55bdb6ef7068dce400a303d365ffd5accc969142",
   "group": "Изгибы"
  },
  {
   "title": "Изгиб большой 90° влево",
   "img": "img/013.jpg",
-  "sha": "b2e5e1dd3e91e794d1db3f63c71142e731588c0999677113f0f161d9ccc315a0",
+  "sha": "69176bca7143ac787917d5d5c510eaf52dc85763a2bf7812941e16ee0099b22f",
   "group": "Изгибы"
  },
  {
   "title": "Изгиб большой 90° вправо",
   "img": "img/014.jpg",
-  "sha": "6b2b98a4ef9d2df7ca80aea9e499ab546e68718214dfde3022772c7896969c60",
+  "sha": "4e767a577802657375a58585d2beceb062b050659e14935ae05581af91615ca5",
   "group": "Изгибы"
  },
  {
   "title": "Изгиб малый 90° влево",
   "img": "img/015.jpg",
-  "sha": "4f67dd8eda13a8d24b1fc333fbee6c56c50a5a97a73770a917951245fe6c84cc",
+  "sha": "c7513334aaff11cc27cb7dbf6049d55fc7a5ca04864c0f4f5a29bdc557eac6db",
   "group": "Изгибы"
  },
  {
   "title": "Изгиб малый 90° вправо",
   "img": "img/016.jpg",
-  "sha": "4b53a3a4cf3ab788ebbf4e6f7b01635b27bfaf454164901239c731c733481266",
+  "sha": "fddcf24f1580edd884414764c3cb4da32bf44cc96686579570be5a85097b0f1a",
   "group": "Изгибы"
  },
  {
   "title": "Гибкая прямая 144",
   "img": "img/017.jpg",
-  "sha": "35963f707c0a3e9153d8669e62b1b9ac0d90b6eee33a9bac5a135c46931b0b0e",
+  "sha": "c71f34124d078e0436731b4f338d039955e0cefa903f2de0dd9f348355959a9e",
   "group": "Прямые"
  },
  {
@@ -126,13 +126,13 @@
  {
   "title": "Стрелка 22,5° влево",
   "img": "img/022.jpg",
-  "sha": "926d0395427e5acb92d10ac22d7de9d85da49e1117389e09e0a06fbd6345416a",
+  "sha": "e65e5e43a46c9cb1a246cc8f514ab4542826097246e89c43c1134e7c9ab0f29f",
   "group": "Стрелки"
  },
  {
   "title": "Стрелка 22,5° вправо",
   "img": "img/023.jpg",
-  "sha": "901c904101a87929b000101d05034510b7d3a28fe69ac8348ccf518e5237951a",
+  "sha": "e8f66944c24cdeae8b1e9455843e570d74ee30bf7c04d43e0425825e413d171f",
   "group": "Стрелки"
  },
  {
@@ -143,7 +143,7 @@
  {
   "title": "Стрелка Y 22,5°",
   "img": "img/025.jpg",
-  "sha": "f78d71d43da08ec86a2b2111d6632d4e3d12e6447ecac7913128281fb02867c5",
+  "sha": "38719986249349ea5a0dd2cce0debff111b9af744309d66bbcb9a8f204ccf0e5",
   "group": "Стрелки"
  },
  {
@@ -164,61 +164,61 @@
  {
   "title": "Стрелка трёхсторонняя",
   "img": "img/029.jpg",
-  "sha": "e5af2e7fa19e49f2364351fde4d16583610dc2762b6fe0713323673e95a04813",
+  "sha": "238d653d66046594728a2bd9e3eaf6fb8a6eb97c46520e2e31462e255bc9c48b",
   "group": "Стрелки"
  },
  {
   "title": "Стрелка Т-образная",
   "img": "img/030.jpg",
-  "sha": "a37db5a3ce19f3f6ea1a4e77fc8972865e89d487f6fbfc84edd25955baed1bed",
+  "sha": "80ab5930c9e98a9f198d36d728495d41f32f9330bbbcfb824cb581f34b21a3ed",
   "group": "Стрелки"
  },
  {
   "title": "Стрелка на соседний путь влево",
   "img": "img/031.jpg",
-  "sha": "22842b9ad5fb03791d4bf3bbc130603ace8060e90f476896cf26bb02990a7a2d",
+  "sha": "c9233bab01bc97dec7d72f543aac928b4536e2e52d3e8d18d0936e91291d14c8",
   "group": "Стрелки"
  },
  {
   "title": "Стрелка на соседний путь вправо",
   "img": "img/032.jpg",
-  "sha": "0dfb09e08acaa1aa966ddbe20017a2e3f69a7b9d21b6191281fc66482b421e31",
+  "sha": "1ee0d8b342d91fd2d6588ce56747b29a8827fda3a5c5a14d2c9873ef5b1d46a2",
   "group": "Стрелки"
  },
  {
   "title": "Стрелка в два параллельных пути",
   "img": "img/033.jpg",
-  "sha": "2adfbc61f8d5bd0a71c804556394d38ead347850f44457e15f910c8885c1c023",
+  "sha": "750ce7ae4336ff3041951e24ff69e06559e0d5ba562ca94cd97ea2a814e8a20a",
   "group": "Стрелки"
  },
  {
   "title": "Перекрёсток 90°",
   "img": "img/034.jpg",
-  "sha": "fb6bd981b9c18b6ff05960d117a8c507dd0b1f1b33d7a0bf3fb296cd325ed0f3",
+  "sha": "417cccdbb7ee449f608a235d48743dfadfb43ebdad954e66fe34a913de443c66",
   "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Перекрёсток 45°",
   "img": "img/035.jpg",
-  "sha": "69e9a0090dab7723dad16dcb900efc183b2e43362204b16ddfcc8f4f17f9b4c9",
+  "sha": "997dc318f8815f39215f9dea5f62dfd109e0e6d44c33283a21b5b481e159ad71",
   "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Перекрёсток изогнутый",
   "img": "img/036.jpg",
-  "sha": "d62855a85730d442f1bb538cb16c6058e9a4d08998b558faad126d742ff47f28",
+  "sha": "b2632556998a365605471a8af511257f843a274dadae09b3fcee04d3ed0271e4",
   "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Двойная прямая 216",
   "img": "img/037.jpg",
-  "sha": "d7220f23a6abb6ec490e01a2d59469a9b87106b0475faafc08860310ae9e86fd",
+  "sha": "7f6ddb602ed6fe9bf52e2ccd2b64b4782126a184e993b7b93f76795060cfb84d",
   "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Двойная прямая с переездом",
   "img": "img/038.jpg",
-  "sha": "88a4ba88e5865e0a00313f39dbfd99b87d42b59f73f82c2d7d4a7fd5ddc00202",
+  "sha": "ae127d4aa1324e4b30401e775d54464fbc6b1c3555aabea821fcf3d4cd61ca65",
   "group": "Перекрёстки и двойные пути"
  },
  {
@@ -244,37 +244,37 @@
  {
   "title": "Переходник папа-папа",
   "img": "img/043.jpg",
-  "sha": "3417a1e4f755bec538cff55a4245277b765dfba47f308cc647d699437ea9fd51",
+  "sha": "fc055958318c82ae786ce7023a7e3c74b88226b517250995f35ae04c4d0a443d",
   "group": "Прочее"
  },
  {
   "title": "Переходник мама-мама",
   "img": "img/044.jpg",
-  "sha": "2929e2dac305ce49bb1c7f1c7f5766ab8c7321a6073b3c01547bd5527a677785",
+  "sha": "957aab51eae2705e7d70026468f0b35dd987a46971af74fd3a639e7fd191d13e",
   "group": "Прочее"
  },
  {
   "title": "Тупик",
   "img": "img/045.jpg",
-  "sha": "b342d5b50c5f4cdee903ddc9688cd7bf4b6733057ce627ded62ce9734ea5176c",
+  "sha": "9b16ab99914226582ff1926649f6192b7ea868e84fd2dca1c4784e56d02d4115",
   "group": "Прочее"
  },
  {
   "title": "Тупик с упором",
   "img": "img/046.jpg",
-  "sha": "aab7c0ca49381014f4339323441a4712de700d5ea63bd1e1088a2433966fe14e",
+  "sha": "80f5016dbba8a58ab45f4553825b1a541946269180026003867e0e550c7bd006",
   "group": "Прочее"
  },
  {
   "title": "Пандус погрузочный",
   "img": "img/047.jpg",
-  "sha": "9e587a8b81563b68ce9f493875bbbccd0462565fc52f11f7698d0f14ea3ad168",
+  "sha": "4644dad4357ea88c82e3adca55c039f31f5f2a9947371a8dd8ae76b1ddf52039",
   "group": "Прочее"
  },
  {
   "title": "Переезд для машинок",
   "img": "img/048.jpg",
-  "sha": "2a4256dabfef07f49d3567777320421b95bc52ecbb15f7234589aa3263344bb1",
+  "sha": "c9ae62f06f9900ce7bfcedd82e679eafb4f4216751cbed537a4b8476f44ceb67",
   "group": "Прочее"
  },
  {
@@ -298,7 +298,7 @@
  {
   "title": "Подъём N 64 мм (на опору)",
   "img": "img/052.jpg",
-  "sha": "7b15c17ce2191200b1db1cce5f49c58643a2a71e4324b1550a7d04ea92aa3bc8",
+  "sha": "5bad8c7a26201affc6faeb4492416a6518ec8b6e8e072079b0e07332f859d03c",
   "group": "Подъёмы, мосты, опоры"
  },
  {
@@ -316,7 +316,7 @@
  {
   "title": "Опора-стык 64 мм",
   "img": "img/055.jpg",
-  "sha": "030e2ef26a26675053522d2ab8fcdefb635648c7e7e92d311e0913599c2672a1",
+  "sha": "13668494295086faa19dbdce96794152f8ed530109fc55c1452a045401cede16",
   "group": "Подъёмы, мосты, опоры"
  },
  {
@@ -424,487 +424,487 @@
  {
   "title": "Изгиб большой 45° влево",
   "img": "img/073.jpg",
-  "sha": "fb4bec470d5461e9f9db939b2235f51c22ba51a3371471417707650f10b0985f",
+  "sha": "8f6dc090f7916fa100e605da7a63e654f5124cf212a8e21af8370fc0abb7da41",
   "group": "Изгибы"
  },
  {
   "title": "Изгиб большой 45° вправо",
   "img": "img/074.jpg",
-  "sha": "494d7bef92334c7498a2b37f6f2f763070b72ade3bce2d0e753d68259cd59987",
+  "sha": "44454587eb2e4aba3d30f8cdf1e0943dc3e4714054e8f10f2ce86e84c6a3caec",
   "group": "Изгибы"
  },
  {
   "title": "Изгиб малый 45° влево",
   "img": "img/075.jpg",
-  "sha": "2812c60c6132c241aa4e4fb1faa8b37491e2173301d145d99b3e8d8c8b2f9510",
+  "sha": "12817266e588d18944b298b6b9244bdc394df44732b6132af4f8c1472f4d97d1",
   "group": "Изгибы"
  },
  {
   "title": "Изгиб малый 45° вправо",
   "img": "img/076.jpg",
-  "sha": "e6f61f465a0f85fbc8223bbf1c7ca80facc1bcb1de4d720923355b889208934d",
+  "sha": "d2ebd3f418c3642da40a5fe8ba85d2cba28900cfaedd9266ea4d96e98a033f01",
   "group": "Изгибы"
  },
  {
   "title": "Стрелка малая 45° влево",
   "img": "img/077.jpg",
-  "sha": "c5e74d0b4894e984c74f722c2c6bdf31483118db5a3b3b6cf240412368496317",
+  "sha": "458d1b79355590c64758540d706bccbfae5c77a37da3c84efca91a72fc3d8ccd",
   "group": "Стрелки"
  },
  {
   "title": "Стрелка малая 45° вправо",
   "img": "img/078.jpg",
-  "sha": "c83c8cf3b8b75a17c94b63aafc016e31930ac5dbd8813262e1cd6a7bbd90584b",
+  "sha": "ce4707186ed517a5bf98d13b9e074249cfb975181dfd9c7a9b686227660939e0",
   "group": "Стрелки"
  },
  {
   "title": "Стрелка Y малая 45°",
   "img": "img/079.jpg",
-  "sha": "c89501346e136d643fab1ac9e8776a458ca2f057987d9ab6b9f0e0d9b9f75e82",
+  "sha": "cebf7649330c873dfdc388cfb7b7b7138315ace110777efc0a597c9a17fa0318",
   "group": "Стрелки"
  },
  {
   "title": "Двойной изгиб большой 45° влево",
   "img": "img/080.jpg",
-  "sha": "27d5a12e18b1299fb208457d6e8c53be22a63cb91718aea8065325f886782f14",
+  "sha": "9c7816832fe6de6ea70369b412cfe061d49071b5e2c11a983b3786c3376945cb",
   "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Двойной изгиб большой 45° вправо",
   "img": "img/081.jpg",
-  "sha": "dfdea9fc89891c58e13847298af2d0406b37d3d63b9ddf9a4d159af99b1775ca",
+  "sha": "d845c14938f5d2b653354735985963ded2a6dcea296a80e162a0a8aa09417b00",
   "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Двойной изгиб малый 45° влево",
   "img": "img/082.jpg",
-  "sha": "2b6cd63ef9f90d5db9e626c1f291f629b3218bee69ebd2b4f414a4c1645a143e",
+  "sha": "f22e3c796d7cdc0ab54118416bf0274d3f207a811716b137981179ef17c51d49",
   "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Двойной изгиб малый 45° вправо",
   "img": "img/083.jpg",
-  "sha": "4509e8db2e01110d20c69d002b616f72789164ea7a28aa1a6ecda3b689c28abe",
+  "sha": "74b2148e91ea722666af9dd88ce705bb6fc9943646d57e12fd5cc4ef4cd9368b",
   "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Стрелка большая 45° влево",
   "img": "img/084.jpg",
-  "sha": "922ca1fc348dd905b2f1800d67912939d3b3d1c0c6ba20c801bf26ae58bc57c7",
+  "sha": "14c40b682dd8d7710ef82ee746d6312f402bb655199b3a65b6a56d2352abe283",
   "group": "Стрелки"
  },
  {
   "title": "Стрелка большая 45° вправо",
   "img": "img/085.jpg",
-  "sha": "b35250b433ed0265c500152b03e66f8033bbf8ac4dfef99fbf8caad440610d43",
+  "sha": "a8f376197c97ed45bd677c60b23262d49fa64fd332ebf225a7fa8fa8b1dc05a9",
   "group": "Стрелки"
  },
  {
   "title": "Стрелка большая 45° с ручкой влево",
   "img": "img/086.jpg",
-  "sha": "a9664061d74650e6ae2dfea2863ed4e21381cce8b1c092621e36a80281e532eb",
+  "sha": "cf174a1fa3ab786166d1d99a3dbd3fcea0cd30fc036bb5df2b15bf642c50374d",
   "group": "Стрелки"
  },
  {
   "title": "Стрелка большая 45° с ручкой вправо",
   "img": "img/087.jpg",
-  "sha": "f55d070672f9618ccf94417bcb8a557f1fd8f7903a260a121e9cc74f6f322d9e",
+  "sha": "7fe7b692caa0630be513902825193a97529f10823d5a0997942a8e6874c2f23d",
   "group": "Стрелки"
  },
  {
   "title": "Стрелка Y большая 45°",
   "img": "img/088.jpg",
-  "sha": "e2553ed757da500059f019839c3ef80329c89102fb5e2a97bd10010906a7280d",
+  "sha": "0b98e7a68ab268b394142bfdc1b9b3139866730d32caeaf608f3fd79005574a9",
   "group": "Стрелки"
  },
  {
   "title": "Перекрёсток изогнутый 90°",
   "img": "img/089.jpg",
-  "sha": "ecf0415b918a70f791387a30646f261bd44ed9d87efae39f0993b188a331c272",
+  "sha": "df3e579789be09586111362e09e3ee87d25514fd258b09893456110bbb031e42",
   "group": "Перекрёстки и двойные пути"
  },
  {
   "title": "Поворот 90°: один путь в двойной влево",
   "img": "img/090.jpg",
-  "sha": "326868b511b0c4997c55ade39ee1e32bbaa7460a537df8f0858fa73d3a5ea89d",
+  "sha": "d4c1a5ab750f6eff78b743fcb2e02af73eeceb5f3d570005ef1fb3e2d81d5ea8",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Поворот 90°: один путь в двойной вправо",
   "img": "img/091.jpg",
-  "sha": "488287122472ede52275605314c9b9162b5f3ec443c50fa35905be7dd6cc8f93",
+  "sha": "2126b21804bbe40ba8d036102399db81967693b9257495c44acf254864c0353b",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Двойной сдвиг вбок влево",
   "img": "img/092.jpg",
-  "sha": "0753b5e1871a4977614cb0c3e49c658e691f22a5a044e10fa1933040cbb41425",
+  "sha": "6a59a4323566d9658ec5ccf87bdb194640231f753980aa6d81b27c8f64376905",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Двойной сдвиг вбок вправо",
   "img": "img/093.jpg",
-  "sha": "5be9879eaede1017d5be118edded779ebd5e761c159678dd63a3fd43051e572d",
+  "sha": "3d1d50d6fff17c1e7e5d4ba12e6accec664b7936ef9e00939d337e01caacbc50",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Прямая с двумя переездами крест-накрест",
   "img": "img/094.jpg",
-  "sha": "ed57401d15f9a0fc22f66dfcac9b0837b641a42d384fd1ea810e95c911646ea5",
+  "sha": "fce44d23bd150e2ec1358f64afb52abacebd54f229fe2ba7c2c11272bcd116c9",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Двойной поворот 90° с переменой путей влево",
   "img": "img/095.jpg",
-  "sha": "8c99fd706f1f3dad6e739a34dfb2bee602d10af4ef9922d0fb0860e32ce0af28",
+  "sha": "d564e4901c25be12e6e84afecd64358d27a1ca86070e0c683530d83821cebb54",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Двойной поворот 90° с переменой путей вправо",
   "img": "img/096.jpg",
-  "sha": "9195c1138ec62765b6532b9d4b1b4179301bc6194a848c7ea0537499b020c80b",
+  "sha": "def6089f7503234259fef2fe9259463996a5cd2da0f406b3d583836d8f296391",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Перекрёсток: один путь через двойной",
   "img": "img/097.jpg",
-  "sha": "e01b74e54cafad473f58be550f39b212c4f0e215986c0a4edb51d54e9dcb6afc",
+  "sha": "35a60cc03849b21de72e732f003206085a53ee13ab9c49b5faf0168cce2ff6f4",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Перекрёсток двух двойных путей",
   "img": "img/098.jpg",
-  "sha": "150e44fb49c7e84c01d8f4ca89d544afc2b24836ddbd3fccc22617840198d64e",
+  "sha": "e5d3b5a009c9b1d0550e712b420ba9b3556bb00e0507348f125a1e18a17c490b",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Два изгиба навстречу крест-накрест",
   "img": "img/099.jpg",
-  "sha": "eea34120033a34bee81bdc4840fc0fcc538092705b9d736ea591b6a4d08aeb23",
+  "sha": "f6bfc657b8478571c565ed744fd2aa5c1fa357a2dbca8a460095c08a2f462d21",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Перекрёсток прямой и поворота влево",
   "img": "img/100.jpg",
-  "sha": "adb0723c16cacc266f6a0df311900e8dbaec502e4d0a2c8caf7331203e197679",
+  "sha": "19576aacd375e9fa39cbd5694fa383b36d914ccffb5296891d4f7433390cb940",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Перекрёсток прямой и поворота вправо",
   "img": "img/101.jpg",
-  "sha": "530b8589c0deb00d6204c12ea4830406ad9607b67f111b480707e9e13b062822",
+  "sha": "7f9efdfee2cf659bf8dfb9c8bb72f1c5cd69b0dbd60f4e3ddb49fcff798f8db1",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Перекрёсток двойной прямой и поворота влево",
   "img": "img/102.jpg",
-  "sha": "077e3b07512a2c42ea965ef561242093f0abc75db70f088270724105bb9d1b1a",
+  "sha": "eea232949bf63a83b0aaf33f0dcad33b38ef644f54aceb6795c46a08edbfc0b4",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Перекрёсток двойной прямой и поворота вправо",
   "img": "img/103.jpg",
-  "sha": "770f3db94b23fd31bd614c4854885d1e67d5a13c25991326ade7c8988280bea9",
+  "sha": "91019e49b16cbd0a21f7dd35b4339070a7f51a98c7efe8e69acc6e4d8745b7e7",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Перекрёсток прямой и двойного поворота влево",
   "img": "img/104.jpg",
-  "sha": "81317d662b8a410d9ece1e2ae0821b6b75fcbafeb31d8ddb28f23876854db762",
+  "sha": "503555929d58379b440bbdd44891f4db8d9b1628bfd5ca5b4803825597954734",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Перекрёсток прямой и двойного поворота вправо",
   "img": "img/105.jpg",
-  "sha": "22d119145575e7ee075156c192b29102023908b018c1f6d74183c6579ee74099",
+  "sha": "4d5b394b3c27eeb04f3f6ec8f6d0035b1dc43e70e9fade6303152b0ec61f7c51",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Перекрёсток двойной прямой и двойного поворота влево",
   "img": "img/106.jpg",
-  "sha": "b801e8341460d89a9d9ece54f990d0700ad765ed149f6116136db97ea2368720",
+  "sha": "ad24c2b0cbb9614f746e7682f2f749fad5bab479964cf16d4f0ff843ddeff98a",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Перекрёсток двойной прямой и двойного поворота вправо",
   "img": "img/107.jpg",
-  "sha": "12807c17506806c14f423761cdf380dc777115d7c8dc77597e1bba4dcf12896a",
+  "sha": "1c46e25ec95ba5450a3c4f0dcf71b0fbf0a73b6102047974b289aef1245b9725",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Перекрёсток двух двойных изгибов влево",
   "img": "img/108.jpg",
-  "sha": "64e5e65f2508a9f3ea385e2f662fbd2a960019269080f38c6b4ebe85f3ca497f",
+  "sha": "cb00afa2dd31277fa7d9b8c4c15268d601539a70417dc6af12085a08ad0759d2",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Перекрёсток двух двойных изгибов вправо",
   "img": "img/109.jpg",
-  "sha": "0dffad77b5ac057b0033b7f72e9a03a358bd96041b0fffbeffe0a997d9ff549a",
+  "sha": "7121407e42d321bac462a99455059abb185889cb13cf07323a10edc3bd480603",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Перекрёсток с поворотом влево",
   "img": "img/110.jpg",
-  "sha": "538d6b8f511aa3f5daf38aa4f8557b81e18a175b19806a9517ac83e5d8dd6a20",
+  "sha": "9d3e4eb480f72f6488fe9d77f519a2f5de4593c0c209fe9ac0b35d4d86be7f56",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Перекрёсток с поворотом вправо",
   "img": "img/111.jpg",
-  "sha": "c2bdc1556a623ffd1825b2ce4d6bd408828c500a4b61671343bea982b76bffe0",
+  "sha": "a2e0446b19860704c68ea70916e22c67fd2556f6045f4c2693906900df0ea64e",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Перекрёсток со сходом влево",
   "img": "img/112.jpg",
-  "sha": "0d00edb80e2f5baa4a280b87e471cdce6f44212f392d5f310d3f4f5092502abe",
+  "sha": "70c56493831617bccc546f16d39fcc09a81eabca0cf39dc7078221ce49fb49d1",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Перекрёсток со сходом вправо",
   "img": "img/113.jpg",
-  "sha": "cc0e6b50a7fff001b5901a2a7d4f1683df3f7d589ca884cfd7fa76c6fd6eca97",
+  "sha": "e891941d9835d7728be88b6f75a48db297fd9590ed62e72d01783ac15dd0421e",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Два схода крест-накрест влево",
   "img": "img/114.jpg",
-  "sha": "ad8bdf3fdf137a216906b34a3258456f793af37fe00b53cc244c87789dc0872c",
+  "sha": "85cf6d61f5c9693639c71e578ded11c8af8daf0ba22e9dd0f70308beec4cb243",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Два схода крест-накрест вправо",
   "img": "img/115.jpg",
-  "sha": "c8708a73f2c415730e15929cccafb0f11eba97bf35c25a6d22e73807ae7b7873",
+  "sha": "4543543bf147df27d66a4810cd53f745e6206ba190413c59aef0528fb042763d",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Угловой перекрёсток влево",
   "img": "img/116.jpg",
-  "sha": "3432f585b99eb722569d1b9e5f63ef5cc4b96f4dfbf865d03a4980e5f580605c",
+  "sha": "21f0c535181100fee5ca68eaa1993bfa3cdb72ffd7739ca4c0a833d33956d5db",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Угловой перекрёсток вправо",
   "img": "img/117.jpg",
-  "sha": "0239e71e085bb4f605f19a3d11a92ba7265d416d2963db4c347b13c13df7c89f",
+  "sha": "ac21209f3cae6e7680ff98760cc3307795d73bf2d204468d2f8099957506d8a1",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Двойной угловой перекрёсток влево",
   "img": "img/118.jpg",
-  "sha": "ea26bed0e96c9fec90bda87f3a9b8d03fe8e9123b4143aae9794bfaed9b92db9",
+  "sha": "eebd558a2b9584f149ad36618597838b680690b690da36a8425003b163574da2",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Двойной угловой перекрёсток вправо",
   "img": "img/119.jpg",
-  "sha": "010b9bf5a09a2514f412056fcec241a9d8aa2d5d6c4b87c83c6af80bddda3086",
+  "sha": "084fe7a9127ccb423e143feda92376fd4b57ffd43830d7438b1d44c152c906ff",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Двойная стрелка с поворотом 90° влево",
   "img": "img/120.jpg",
-  "sha": "fcc5cad4f04575ce58d67136635f4e22215d8e657c38b93a29454a9b5a75af50",
+  "sha": "62115957f18c4e97234950843d196c25f6b718e948a5c405367a678a5bae7e7b",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Двойная стрелка с поворотом 90° вправо",
   "img": "img/121.jpg",
-  "sha": "2ce4c3fe64d2edcbbf65a72662711b1fc40a0af921547753473e07b9863dd8a9",
+  "sha": "bafdff9482ec5ef3d2367dfbaeb1bcf10ac3dcc87c9d89105675e1f3c1cdcf27",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Изогнутая стрелка влево",
   "img": "img/122.jpg",
-  "sha": "06b7226770dc4d95f2c838a2da8a110fcfdb60d50f7238d9348d04a77c479b95",
+  "sha": "3c03a338a01183b222eb19116e885da154241fe2f4efd9677fdf396ebcefc30a",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Изогнутая стрелка вправо",
   "img": "img/123.jpg",
-  "sha": "40b1ee3166aa98eb4a3f9868d037e85dfe07dab2a8de01147682ce53f542e80c",
+  "sha": "b2a62429801d4301bda701eebcc112d4b9d47be67b84199b40a1d68eccc491c0",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Стрелка на три пути в одну сторону влево",
   "img": "img/124.jpg",
-  "sha": "f427ed680d481459d8ef72c6ee22c0023bc28ba90dec753b3355db3f215ecce7",
+  "sha": "e3054d21e601315ad0a90260595906f5ec755ea2e134ab584284f5eb30116609",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Стрелка на три пути в одну сторону вправо",
   "img": "img/125.jpg",
-  "sha": "2d832cf1a83bf16a1b7bff8e8f268156fb14d8eca8ad274e04389c6fa4b461a6",
+  "sha": "ebb1f8fbd14af958a484c587f502ee97e34420627632e13033051d8a772ddde8",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Стрелка со сдвигом двойного пути влево",
   "img": "img/126.jpg",
-  "sha": "188b31eb162bd3eb5a326a33d0eaad263a752ce23a93d8cfa806a3fec098d76d",
+  "sha": "bd8a8cd33a849842c2ad4aa3500d485d6191ec84e59a84f9e36a364ca448213c",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Стрелка со сдвигом двойного пути вправо",
   "img": "img/127.jpg",
-  "sha": "3f032a5bf0bc7ff5d4abd70717c7629d19f71093636656ae5f3fe81eb0263499",
+  "sha": "5f8fc4365bf7b4c5eee26f2d250296e0e2fb1cd598a25bcc22b9e4ce502ff5ef",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Стрелка в три параллельных пути",
   "img": "img/128.jpg",
-  "sha": "73e4e44e5018ebbe52a276b5ed0c76d83941ddf392237a4e520931bded433cc8",
+  "sha": "811b2803293d340efd3215bd47670b06fb03eca069ebda75c7ab50d2ad6fc972",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Встречные стрелки влево",
   "img": "img/129.jpg",
-  "sha": "4f2a0082429333977ab285d5d00f3c438c6d1804d374e46f2ed4a60633ee94a7",
+  "sha": "033288652b962174acc804dceab6ff7cb0243454de875a5abdbcb2cc40df3325",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Встречные стрелки вправо",
   "img": "img/130.jpg",
-  "sha": "32a59f94e485c6196a3f5e88abe1f452b0650b4a1379a347df43567384e876e9",
+  "sha": "7372671590003ef9c44b2a9090d873c6b65750bb88f3e732440a4b65d3a1f5d2",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "K-стрелка влево",
   "img": "img/131.jpg",
-  "sha": "428b8a927bd6e1af2d9dbb4e19316cc050b0eb988d2181c1d6e577fcb46ffe6a",
+  "sha": "dab78079237be1897d5482772811c0736ee0b0510511d3c3d24ddc321b35cfe6",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "K-стрелка вправо",
   "img": "img/132.jpg",
-  "sha": "f082b210eedca3e6f5725a3af450d8ee3ede4312f821d595b16933e9e463a76a",
+  "sha": "9d47487a337954cf1f685c07ce5f10af515a519da14ebb8b22bf110d7a0b8f89",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Двойная K-стрелка влево",
   "img": "img/133.jpg",
-  "sha": "193782dbf74cdb3c2b93be467b551193b37f6dad79494ab74d5570dd3eed77fd",
+  "sha": "2c25d4b139e2b8e37e2980d6e0b73c8181cd3dfc8031a71d7b22c786dc596994",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Двойная K-стрелка вправо",
   "img": "img/134.jpg",
-  "sha": "a69dbd21be5684f1bb6949846fcb7ff0dd33a3ce60cc471ca668215dc8f1805f",
+  "sha": "5e8771c6c91f4cb1d8a6aa7de88eca7b2d659cb1a1f07450a79970fdfaf968c8",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Изогнутая K-стрелка влево",
   "img": "img/135.jpg",
-  "sha": "494bcbf3470a0c96bf3eebabac75110c9982c7856b2d96c61251975cc34072b1",
+  "sha": "18c4c5192d039b43be8c76570c9b9d635cd934b063281efc0a1aff36042df8d1",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Изогнутая K-стрелка вправо",
   "img": "img/136.jpg",
-  "sha": "b59ff3e9dfe1c36606dc865f8b91405f48bd1d6edcfcf7c98c7eca101121a9ab",
+  "sha": "5e63a7a0679d3ca539d36cc078d403e39c132c88a310637675a3e4c134714ac2",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Двойная изогнутая K-стрелка влево",
   "img": "img/137.jpg",
-  "sha": "6e0b130313031ec77bcf911450b63dea2119a7e550ac4ea177a7d40224733b59",
+  "sha": "10cbf76a390b4ab65072e3d2e8b2166b8d1d297a6cbf4e767066c958a23baeb4",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Двойная изогнутая K-стрелка вправо",
   "img": "img/138.jpg",
-  "sha": "2bb8b896eb8027bdd4b2c7fe7bacdf1c89784c28b9e85fe6ba92a59ea46bd00b",
+  "sha": "24ad3be5b706f3cbcd1c5313283add80407b08ee7f5d3247ba3b0c6e29006f72",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Развилка на четыре пути",
   "img": "img/139.jpg",
-  "sha": "865023e30e3afe74d9386458fb0d3a79d29980c587cf699ed16c93ae2889e342",
+  "sha": "732a5339ed9c8972382919f9570cd3e86a645f5b05a20ed0a36bc5f708d40139",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Развилка на пять путей",
   "img": "img/140.jpg",
-  "sha": "bae35c82b5d692c483368104698d2d6c7da3531dc4a4ecb22b3e32b3f0daf0de",
+  "sha": "e3f54813535c755bb178b4101cc778f742d7ee5ec72f5bfe1c0567678ca24d73",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Встречные развилки на два пути",
   "img": "img/141.jpg",
-  "sha": "61807ca438a7ada45ff0693ae72e569252d6261656028196d36959a985306fd2",
+  "sha": "21b9d92c213214e17d1826a7def43dea1e9f33c45861eda1f5f263b4a3fffb69",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Встречные развилки на три пути",
   "img": "img/142.jpg",
-  "sha": "dc357069638bb2c03410cb1c8f9ff3527b3aadcded09b718f61818afabcac8bb",
+  "sha": "440af988829c9a347c33d53766ad177cae3d8278779361e8d4d68a95bfe421ea",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Т-стрелка: один путь в двойной",
   "img": "img/143.jpg",
-  "sha": "40eba08d6bccdc9ade83103f4c7d31788e943aa0c49cd4134efcbb312aae714a",
+  "sha": "7773caacfe5f0f56e437b628d85929ac90a07bf68b8497c1e2a3d19a568b1997",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Т-стрелка: двойной путь в один",
   "img": "img/144.jpg",
-  "sha": "b2c09a82515a2e84b64a2a44da41b67a34689df3566ee5c07ab9267f546149bc",
+  "sha": "aec40109a457910b4d80b1e0e211fdc061060d7c330d91bde50cd1f047a15eb3",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Тройник 120°",
   "img": "img/145.jpg",
-  "sha": "a487a980874729bb5f881b9b7aa100d08fff79980c820c61290438331e0499c7",
+  "sha": "197df0d8e865823fc5fd562a97dfe5ad3eeb7779c0aa8ecd9c0272de9e96b634",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Двойной тройник 120°",
   "img": "img/146.jpg",
-  "sha": "99b9f0cd700a9d9d6e996f30c5b34a5ad5ad1bb57c4fce7dbc9022504e59f3b0",
+  "sha": "41d611e4d8a0747c68b64366ee4612789b3b03ee1cbfb9b2e9c9d5e02c4b8f5f",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Звезда на четыре луча",
   "img": "img/147.jpg",
-  "sha": "3685afa9fdd05e12d236a2023496edb6fa7f3b2383dcac4eedbea93156593d80",
+  "sha": "45cc3877cc9bf03d1aba18469e4bc1d1ea2232605e8bdde7c77deecbd6fb32c7",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Звезда на пять лучей",
   "img": "img/148.jpg",
-  "sha": "e1e79c1bedf8e09f4b765f84349e72ebb2a3e54b9811eb814cdfc5a01f3b8353",
+  "sha": "ee46eec5d330f47f1438d57bba511e0ee606b7914e9e0cd35952f7a411754081",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Прямая с переездом крест-накрест влево",
   "img": "img/149.jpg",
-  "sha": "d00e5924e35b2c08a08c403e380a10422bdc5c164a80b1595723903f7a06c502",
+  "sha": "a69a6762bb236c10c1969992e42b97dec6fbfc983a39f9a0df8e75148d17740e",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Прямая с переездом крест-накрест вправо",
   "img": "img/150.jpg",
-  "sha": "1c399851191b9997638da5ed939e69593f8d7a10eda9dfe084804e4e7dfcadc7",
+  "sha": "833d9b7126de4deca649f35d13578ad29cfcb9f3e91ed395ab27d89f470bfe37",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Три прямые крест-накрест",
   "img": "img/151.jpg",
-  "sha": "abbb9fe9c04e8989d00acbf057a916f2dce8642cadeb24f7bb9f4c7624f4fcb9",
+  "sha": "13b0532c5d6b9468ffad1c1744e198be5ec719e91c83b9285e16de6fbadfe130",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "«Ножницы»: два сдвига крест-накрест",
   "img": "img/152.jpg",
-  "sha": "fac4221e4183a26f33c9896e1b9463611df06072f63cafe693f73be4f737c2cd",
+  "sha": "fb65fcc98305bca81a298a0d70cda1ad41f93aec15856e64140b5223e1262f96",
   "group": "Сложные стрелки и перекрёстки"
  },
  {
   "title": "Снежинка: восемь концов",
   "img": "img/153.jpg",
-  "sha": "c2123c24c6f5bdbeab02e172af8c498925f103d5cbdbdb5f5276e7d8f87375d7",
+  "sha": "091298215986567ddb6243d669cd4a8a1867771091fa2e7843f51b3e2e6b1a72",
   "group": "Сложные стрелки и перекрёстки"
  }
 ]
