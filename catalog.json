@@ -502,13 +502,13 @@
  {
   "title": "Стрелка большая 45° с ручкой влево",
   "img": "img/086.jpg",
-  "sha": "47ae6f988fdea2c07e4a6a470d2c394120558d5fa613dbc60f2b70a8550f81bd",
+  "sha": "5e34735b9f3ae916d5fc8f8f807966b5c874759b0a891bd5afca0c9a855fb775",
   "group": "Стрелки"
  },
  {
   "title": "Стрелка большая 45° с ручкой вправо",
   "img": "img/087.jpg",
-  "sha": "2da9d9e3fdd657166a28e11e6b9a7e2bb94a1e00f5bbcc44565b0e6ff590798f",
+  "sha": "2714e72193161130de0a21bfe91f3dacff2c793d735291d99657fdcbeb555292",
   "group": "Стрелки"
  },
  {
@@ -918,5 +918,17 @@
   "img": "img/155.jpg",
   "sha": "0b30c9615bb41b8b229880f786b333da05023f2d5b0fb90570e6e5ea84c0c2b5",
   "group": "Прочее"
+ },
+ {
+  "title": "Стрелка малая 45° с ручкой влево",
+  "img": "img/156.jpg",
+  "sha": "34babfafe19d15802b9335afd6176d1d90c65c246279d393cae286d5b591da97",
+  "group": "Стрелки"
+ },
+ {
+  "title": "Стрелка малая 45° с ручкой вправо",
+  "img": "img/157.jpg",
+  "sha": "1fb7a20c0d29dd94059e5265b50727a20a2a49635027fffa49dc7877deda2816",
+  "group": "Стрелки"
  }
 ]
